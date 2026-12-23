@@ -8,7 +8,7 @@ try:
     host="localhost",
     database="Clinic Appointment",
     user="postgres",
-    password="54321"
+    password="YOUR_PASSWORD"
     )
 
     cur = conn.cursor()
