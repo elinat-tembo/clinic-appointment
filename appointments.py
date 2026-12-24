@@ -139,6 +139,14 @@ class AppointmentsPage(QWidget):
     def __init__(self):
         super().__init__()
 
+        self.setStyleSheet("""
+            QDialog, QMessageBox { background: #eef3f3; }
+            QLineEdit, QPushButton, QComboBox, QDateEdit, QTimeEdit {
+                background: white; color: #1f2933;
+                border: 1px solid #9fb3b6; border-radius: 4px; padding: 7px; }
+            QComboBox QAbstractItemView { background: white; color: #1f2933; }
+        """)
+
         layout = QVBoxLayout(self)
 
         title = QLabel("Appointments")
