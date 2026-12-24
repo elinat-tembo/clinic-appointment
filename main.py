@@ -192,6 +192,6 @@ layout.addWidget(sidebar)
 layout.addWidget(pages)
 window.setCentralWidget(container)
 
-window.show()
+window.showMaximized()
 menu.setCurrentRow(1)
 sys.exit(app.exec())
