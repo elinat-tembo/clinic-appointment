@@ -11,6 +11,7 @@ from PySide6.QtWidgets import (
 from db import get_connection
 from patients import PatientsPage
 from doctors import DoctorsPage 
+from duties import DutiesPage
 
 STYLE = """
 #sidebar { background: #123c44; }
@@ -153,7 +154,7 @@ dashboard = Dashboard()
 sections = {
     "OVERVIEW": ["Dashboard"],
     "ADMINISTRATION": ["Patients", "Doctors", "Departments", "Buildings & Rooms"],
-    "CLINICAL OPERATIONS": ["Appointments", "Doctor Duties", "Medical Records",
+    "CLINICAL OPERATIONS": ["Appointments", "Doctors On Duty", "Medical Records",
                             "Payments", "Reports"],
 }
 for section, names in sections.items():
@@ -170,6 +171,8 @@ for section, names in sections.items():
             pages.addWidget(PatientsPage())
         elif name == "Doctors":
             pages.addWidget(DoctorsPage())     
+        elif name == "Doctors On Duty":
+            pages.addWidget(DutiesPage())
 
         else:
             placeholder = make_label(name, "title")
