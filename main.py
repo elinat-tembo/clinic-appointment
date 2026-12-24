@@ -11,6 +11,7 @@ from PySide6.QtWidgets import (
 from db import get_connection
 from patients import PatientsPage
 from doctors import DoctorsPage 
+from appointments import AppointmentsPage
 
 STYLE = """
 #sidebar { background: #123c44; }
@@ -169,7 +170,9 @@ for section, names in sections.items():
         elif name == "Patients":
             pages.addWidget(PatientsPage())
         elif name == "Doctors":
-            pages.addWidget(DoctorsPage())     
+            pages.addWidget(DoctorsPage()) 
+        elif name == "Appointments":
+            pages.addWidget(AppointmentsPage())     
 
         else:
             placeholder = make_label(name, "title")
