@@ -10,6 +10,7 @@ from PySide6.QtWidgets import (
 
 from db import get_connection
 from patients import PatientsPage
+from doctors import DoctorsPage 
 
 STYLE = """
 #sidebar { background: #123c44; }
@@ -167,6 +168,9 @@ for section, names in sections.items():
             pages.addWidget(dashboard)
         elif name == "Patients":
             pages.addWidget(PatientsPage())
+        elif name == "Doctors":
+            pages.addWidget(DoctorsPage())     
+
         else:
             placeholder = make_label(name, "title")
             placeholder.setAlignment(Qt.AlignmentFlag.AlignCenter)
