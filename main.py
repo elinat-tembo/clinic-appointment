@@ -16,6 +16,7 @@ from appointments import AppointmentsPage
 from departments import DepartmentsPage
 from medical_records import MedicalRecordsPage
 from reports import ReportsPage
+from payments import PaymentsPage
 
 STYLE = """
 #sidebar { background: #123c44; }
@@ -185,6 +186,8 @@ for section, names in sections.items():
             pages.addWidget(MedicalRecordsPage())
         elif name == "Reports":
             pages.addWidget(ReportsPage())
+        elif name == "Payments":
+            pages.addWidget(PaymentsPage())
         else:
             placeholder = make_label(name, "title")
             placeholder.setAlignment(Qt.AlignmentFlag.AlignCenter)
