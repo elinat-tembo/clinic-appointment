@@ -168,10 +168,10 @@ class AppointmentsPage(QWidget):
         add_button = QPushButton("+ Add")
         add_button.clicked.connect(self.add_appointment)
 
-        edit_button = QPushButton("Edit")
+        edit_button = QPushButton("✎ Edit")
         edit_button.clicked.connect(self.edit_appointment)
 
-        delete_button = QPushButton("Delete")
+        delete_button = QPushButton("🗑 Delete")
         delete_button.clicked.connect(self.delete_appointment)
 
         search_row.addWidget(self.search)
