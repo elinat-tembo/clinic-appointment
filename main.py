@@ -175,7 +175,7 @@ for section, names in sections.items():
             pages.addWidget(DoctorsPage())     
         elif name == "Doctors On Duty":
             pages.addWidget(DutiesPage())
-            pages.addWidget(DoctorsPage()) 
+            
         elif name == "Appointments":
             pages.addWidget(AppointmentsPage())     
         elif name == "Departments":
