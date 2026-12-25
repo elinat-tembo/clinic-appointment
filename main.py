@@ -15,6 +15,7 @@ from duties import DutiesPage
 from appointments import AppointmentsPage
 from departments import DepartmentsPage
 from medical_records import MedicalRecordsPage
+from reports import ReportsPage
 
 STYLE = """
 #sidebar { background: #123c44; }
@@ -175,15 +176,15 @@ for section, names in sections.items():
         elif name == "Doctors":
             pages.addWidget(DoctorsPage())     
         elif name == "Doctors On Duty":
-            pages.addWidget(DutiesPage())
-            
+            pages.addWidget(DutiesPage())    
         elif name == "Appointments":
             pages.addWidget(AppointmentsPage())     
         elif name == "Departments":
             pages.addWidget(DepartmentsPage())
         elif name == "Medical Records":
-                    pages.addWidget(MedicalRecordsPage())
-
+            pages.addWidget(MedicalRecordsPage())
+        elif name == "Reports":
+            pages.addWidget(ReportsPage())
         else:
             placeholder = make_label(name, "title")
             placeholder.setAlignment(Qt.AlignmentFlag.AlignCenter)
