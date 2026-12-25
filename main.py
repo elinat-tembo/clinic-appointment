@@ -14,6 +14,7 @@ from doctors import DoctorsPage
 from duties import DutiesPage
 from appointments import AppointmentsPage
 from departments import DepartmentsPage
+from medical_records import MedicalRecordsPage
 
 STYLE = """
 #sidebar { background: #123c44; }
@@ -180,6 +181,8 @@ for section, names in sections.items():
             pages.addWidget(AppointmentsPage())     
         elif name == "Departments":
             pages.addWidget(DepartmentsPage())
+        elif name == "Medical Records":
+                    pages.addWidget(MedicalRecordsPage())
 
         else:
             placeholder = make_label(name, "title")
